@@ -1,0 +1,54 @@
+{
+  "unknowns": {
+    "binder": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "recycled": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "protected": [
+    "binder"
+  ],
+  "threshold": {
+    "recycled": 3
+  },
+  "offers": [
+    {
+      "id": "r",
+      "fact": "binder+recycled=7",
+      "cost": 2
+    },
+    {
+      "id": "storage",
+      "fact": "recycled=3",
+      "cost": 2
+    },
+    {
+      "id": "range",
+      "fact": "recycled>=3",
+      "cost": 1
+    },
+    {
+      "id": "other",
+      "fact": "recycled>=3",
+      "cost": 1
+    },
+    {
+      "id": "retested",
+      "fact": "recycled>=3",
+      "cost": 2
+    }
+  ],
+  "admittedSources": [
+    "lab1",
+    "lab2"
+  ],
+  "receiptLimit": 3
+}

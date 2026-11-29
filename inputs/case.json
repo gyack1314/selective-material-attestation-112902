@@ -1,0 +1,68 @@
+{
+  "lots": [
+    "L1",
+    "L2"
+  ],
+  "holders": {
+    "buyerA": [
+      "r"
+    ],
+    "buyerB": []
+  },
+  "requests": [
+    [
+      "deliver",
+      "buyerA",
+      "L1",
+      [
+        "storage",
+        "range",
+        "other"
+      ]
+    ],
+    [
+      "deliver",
+      "buyerB",
+      "L2",
+      [
+        "storage"
+      ]
+    ],
+    [
+      "validate",
+      "buyerA",
+      "L1"
+    ],
+    [
+      "revoke",
+      "range"
+    ],
+    [
+      "validate",
+      "buyerA",
+      "L1"
+    ],
+    [
+      "validate",
+      "buyerB",
+      "L2"
+    ]
+  ],
+  "sources": {
+    "r": "lab1",
+    "storage": "lab1",
+    "range": "lab1",
+    "other": "lab2",
+    "retested": "lab2"
+  },
+  "available": {
+    "L1": [
+      "storage",
+      "range",
+      "other"
+    ],
+    "L2": [
+      "storage"
+    ]
+  }
+}
