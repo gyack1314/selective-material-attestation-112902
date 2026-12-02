@@ -3,10 +3,29 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "material-compile": "bin/compile-proof.mjs",
+    "material-verify": "bin/verify-proof.mjs",
+    "material-accept": "bin/accept-proof.mjs",
+    "material-check-scope": "bin/check-scope.mjs",
+    "material-revoke": "bin/revoke-assertion.mjs",
+    "material-scenario": "bin/scenario.mjs",
+    "material-demo": "bin/run-demo.mjs"
+  },
   "engines": {
     "node": "22.x"
   },
   "scripts": {
-    "test": "node --test"
-  }
+    "test": "node --test",
+    "inspect": "node inspect-inputs.mjs",
+    "compile": "node bin/compile-proof.mjs",
+    "verify": "node bin/verify-proof.mjs",
+    "accept": "node bin/accept-proof.mjs",
+    "check": "node bin/check-scope.mjs",
+    "revoke": "node bin/revoke-assertion.mjs",
+    "scenario": "node bin/scenario.mjs",
+    "demo": "node bin/run-demo.mjs"
+  },
+  "license": "UNLICENSED"
 }
